@@ -555,6 +555,7 @@ img{
     animation: shine 2s infinite;
 }
 
+.sec-title h1,
 .sec-title h2{
 	position: relative;
     font-size: 30px;
@@ -6237,6 +6238,7 @@ img{
 	position:relative;
 }
 
+.page-title h1,
 .page-title h2{
 	position:relative;
 	color:#ffffff;
